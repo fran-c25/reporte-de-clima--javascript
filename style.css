@@ -1,0 +1,42 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(24, 109, 179);
+    color: white;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(84, 135, 177);
+    box-shadow: 0 2px 4px gray;
+}
+
+h1{
+    color: white;
+}
+
+input[type="text"]{
+    padding: 10px;
+    font-size: 16px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#responseData {
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: rgb(84, 135, 177);
+    color: white;
+}
